@@ -1,1 +1,1 @@
-屏蔽抖音首页与朋友等被动推送流（纯黑遮罩 + TTPlayer JNI 静音），保留搜索、私信与主页；支持限时放风、永久屏蔽、关注页放行与底栏精简。 | Block Douyin passive home & friends feeds with AMOLED shield and TTPlayer JNI mute while keeping Search, DMs, and Profiles usable; timed breaks, permanent block, Following allowlist & bottom-bar cleanup.
+屏蔽抖音首页/朋友/商城推送流并三层静音，保留搜索、私信与主页；支持限时放风、冷静期、永久屏蔽模式、关注页放行与底栏精简。 | Shield Douyin passive feeds with AMOLED blackout & TTPlayer JNI mute while keeping Search, DMs, and Profiles usable; timed breaks, permanent block, Following allowlist & bottom-bar cleanup.
